@@ -1,0 +1,40 @@
+.navbar {
+  transition: all 0.3s ease;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  position: relative;
+  color: white !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #ffc107;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.form-control {
+  border: none;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 10px rgba(255, 193, 7, 0.5);
+}
